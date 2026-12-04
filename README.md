@@ -10,13 +10,13 @@ Velocity plugin designed to bridge communication with the backend via RabbitMQ. 
   * GameProfile Modification: Intercept GameProfileRequest to dynamically inject custom skins, UUIDs, and nicknames.
 
 <!-- eukoland-ecosystem:start -->
-## EukoLand ecosystem / Экосистема EukoLand
+## Public EukoLand projects / Публичные проекты EukoLand
 
 | Project / Проект | English | Русский |
 | --- | --- | --- |
-| [frontend-react](https://github.com/Tok1shu/frontend-react) | React and TypeScript website for EukoLand, with player profiles, linked accounts, and skins. | Сайт EukoLand на React и TypeScript с профилями игроков, привязанными аккаунтами и скинами. |
-| [eukoauth-multi](https://github.com/Tok1shu/eukoauth-multi) | EukoLand client authentication mod for Minecraft on Fabric, Forge, and NeoForge. | Клиентский мод авторизации EukoLand для Minecraft на Fabric, Forge и NeoForge. |
-| [EnchantRework](https://github.com/Tok1shu/EnchantRework) | Minecraft plugin that rebalances Smite and Bane of Arthropods through damage modifiers for affected mobs. | Плагин Minecraft, меняющий баланс «Небесной кары» и «Бича членистоногих» через модификаторы урона по мобам. |
+| [eukoland-frontend-react](https://github.com/Tok1shu/eukoland-frontend-react) | React and TypeScript website for EukoLand, with player profiles, linked accounts, and skins. | Сайт EukoLand на React и TypeScript с профилями игроков, привязанными аккаунтами и скинами. |
+| [eukoland-auth-multi](https://github.com/Tok1shu/eukoland-auth-multi) | EukoLand client authentication mod for Minecraft on Fabric, Forge, and NeoForge. | Клиентский мод авторизации EukoLand для Minecraft на Fabric, Forge и NeoForge. |
+| [eukoland-enchant-rework](https://github.com/Tok1shu/eukoland-enchant-rework) | Minecraft plugin that rebalances Smite and Bane of Arthropods through damage modifiers for affected mobs. | Плагин Minecraft, меняющий баланс «Небесной кары» и «Бича членистоногих» через модификаторы урона по мобам. |
 
-[EukoLand on GitHub / Организация EukoLand](https://github.com/EukoLand) · [Browse the eukoland topic / Найти по теме eukoland](https://github.com/topics/eukoland)
+[Browse public repositories / Найти публичные репозитории](https://github.com/search?q=user%3ATok1shu+topic%3Aeukoland+is%3Apublic&type=repositories)
 <!-- eukoland-ecosystem:end -->
